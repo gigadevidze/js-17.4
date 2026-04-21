@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>To do app</h1>
+      <span class="sp1">
+        <input
+          onkeydown="addTag(event, this)"
+          type="text"
+          placeholder="Add Todo"
+        />
+        <button>Add</button>
+      </span>
+
+      <div class="down-container">
+        <p>
+          Bring vegetables and wash them
+          <span
+            ><button>Edit</button>
+            <button>Delete</button>
+          </span>
+        </p>
+        <p>
+          Feed cat
+          <span
+            ><button>Edit</button>
+            <button>Delete</button>
+          </span>
+        </p>
+        <p>
+          Complete homework
+          <span
+            ><button>Edit</button>
+            <button>Delete</button>
+          </span>
+        </p>
+      </div>
+    </div>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
